@@ -39,6 +39,22 @@ I am interested in transforming complex datasets into reproducible, reliable, an
 - Generative AI and LLM-based applications
 - Agentic AI and intelligent decision-support systems
 
+
+## Featured Projects
+
+### [Electricity Price Forecasting and Energy Market Analytics](https://github.com/1FIZANOOR/A2A-Project)
+
+A machine learning project developed during my internship at A2A Energia, focusing on predicting electricity price movements using meteorological forecasts, residual-load revisions, and historical power market data.
+
+**Key components:**
+- Energy and meteorological data processing
+- Time-series analysis and feature engineering
+- Statistical and machine learning model benchmarking
+- Walk-forward validation and quantitative backtesting
+- Interactive dashboards and automated reporting
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, XGBoost, Dash, Plotly.
+
 ## Professional Experience
 
 - **Research Assistant – Artificial Intelligence and Machine Learning**  
